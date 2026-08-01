@@ -169,7 +169,7 @@ grpcio-status==1.62.0
     #   google-cloud-pubsublite
 hdfs==2.7.3
     # via apache-beam
-httplib2==0.22.0
+httplib2==0.32.0
     # via
     #   apache-beam
     #   google-apitools
